@@ -10,19 +10,27 @@ Status labels:
 - **Off-limits:** Installed or owned by you, and AI must leave it alone.
 - **Not installed:** Do not try to run this tool.
 
-## AI Apps I Point at This Folder
+## AI Apps and Assistants
 
 | App | Access Level | Notes |
 |---|---|---|
-| <!-- Example: Claude Code --> | <!-- Verified / Reported --> | <!-- Reads AGENTS.md via CLAUDE.md --> |
-| <!-- Example: Codex / Cursor / Antigravity / Gemini CLI / Claude Desktop --> | <!-- Verified / Reported --> | <!-- Add the apps you use --> |
+| <!-- Example: Claude Code --> | <!-- Verified / Reported --> | <!-- Reads AGENTS.md via CLAUDE.md and skills via .claude/skills/ --> |
+| <!-- Example: Codex / Gemini CLI / Antigravity / Hermes Agent / Grok Build / Cursor --> | <!-- Verified / Reported --> | <!-- Reads AGENTS.md/GEMINI.md and skills via .agents/skills/ --> |
+| <!-- Example: ChatGPT / Claude Web / Gemini / Grok Bot / Meta Muse --> | <!-- Reported / Manual --> | <!-- Reads attached files or pushed private GitHub NOW.md --> |
 
-## Connected Accounts and Services
+## Connected Accounts, Connectors, and MCPs
 
 | Service | Status | Boundary |
 |---|---|---|
 | <!-- Example: GitHub --> | <!-- Reported / Verified / Off-limits --> | <!-- Example: Private repos only; ask before anything public --> |
 | <!-- Example: Email / Calendar / Cloud Drive --> | <!-- Off-limits / Reported --> | <!-- Example: Using Gmail personally is separate from giving an AI Gmail access --> |
+
+## Connector and MCP Safety (Plain English)
+
+- **What a connector or MCP server is:** A bridge that lets an AI app read or change an outside service (such as GitHub, a task board, or a browser) directly.
+- **Start narrow:** Prefer read-only connectors or local synced files over giving an AI broad write access to personal email, cloud drives, or banking accounts.
+- **Never store secrets here:** Keep passwords, API keys, and tokens in a password manager or your app's own credential settings — never paste them into `TOOLS.md` or any Markdown file.
+- **Verify before assuming:** Record whether a connector was observed working (`Verified`) or only mentioned (`Reported`).
 
 ## Local Machine Tools (Optional)
 

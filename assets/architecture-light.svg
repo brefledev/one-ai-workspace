@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 516" width="1280" height="516" role="img" aria-labelledby="arch-title arch-desc">
+  <title id="arch-title">one-ai-workspace Folder Map — Hub vs. Separate Code Repos</title>
+  <desc id="arch-desc">Architecture map showing the five workspace layers on the left pointing across a no-nested-git boundary to separate external code repositories on the right.</desc>
+  <defs>
+    <linearGradient id="arch-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6F8FC"/>
+      <stop offset="60%" stop-color="#EFF3FA"/>
+      <stop offset="100%" stop-color="#E7EDF7"/>
+    </linearGradient>
+    <linearGradient id="arch-stripe" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D4401A"/>
+      <stop offset="25%" stop-color="#0284C7"/>
+      <stop offset="50%" stop-color="#4F46E5"/>
+      <stop offset="75%" stop-color="#E11D48"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <filter id="arch-sh" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#0F172A" flood-opacity="0.10"/>
+    </filter>
+    <clipPath id="arch-clip"><rect width="1280" height="516" rx="4"/></clipPath>
+    <style>
+      .s { font-family: 'Segoe UI Variable Display', 'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+      .m { font-family: 'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Consolas, monospace; }
+      @keyframes flow { 0% { stroke-dashoffset: 294; } 100% { stroke-dashoffset: 0; } }
+      @keyframes haloPulse { 0%, 100% { opacity: 0.13; } 50% { opacity: 0.25; } }
+      .pkt { animation: flow 3.1s linear infinite; }
+      .pkt-0 { animation-delay: 0s; }
+      .pkt-1 { animation-delay: -1.0s; }
+      .pkt-2 { animation-delay: -2.0s; }
+      .halo { animation: haloPulse 6s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .pkt, .halo { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#arch-clip)">
+    <rect width="1280" height="516" fill="url(#arch-bg)"/>
+    <rect width="1280" height="4" fill="url(#arch-stripe)"/>
+    <path class="halo" d="M864,224h5v5h-5zM864,256h5v5h-5zM864,288h5v5h-5zM864,320h5v5h-5zM880,208h5v5h-5zM880,224h5v5h-5zM880,240h5v5h-5zM880,256h5v5h-5zM880,272h5v5h-5zM880,288h5v5h-5zM880,304h5v5h-5zM880,320h5v5h-5zM880,336h5v5h-5zM896,160h5v5h-5zM896,192h5v5h-5zM896,208h5v5h-5zM896,224h5v5h-5zM896,240h5v5h-5zM896,256h5v5h-5zM896,272h5v5h-5zM896,288h5v5h-5zM896,304h5v5h-5zM896,320h5v5h-5zM896,336h5v5h-5zM896,352h5v5h-5zM896,384h5v5h-5zM904,200h5v5h-5zM904,232h5v5h-5zM904,264h5v5h-5zM904,296h5v5h-5zM904,328h5v5h-5zM912,144h5v5h-5zM912,160h5v5h-5zM912,176h5v5h-5zM912,192h5v5h-5zM912,208h5v5h-5zM912,224h5v5h-5zM912,240h5v5h-5zM912,256h5v5h-5zM912,272h5v5h-5zM912,288h5v5h-5zM912,304h5v5h-5zM912,320h5v5h-5zM912,336h5v5h-5zM912,352h5v5h-5zM912,368h5v5h-5zM912,384h5v5h-5zM912,400h5v5h-5zM920,216h5v5h-5zM920,232h5v5h-5zM920,248h5v5h-5zM920,264h5v5h-5zM920,280h5v5h-5zM920,296h5v5h-5zM920,312h5v5h-5zM920,328h5v5h-5zM920,344h5v5h-5zM928,128h5v5h-5zM928,160h5v5h-5zM928,176h5v5h-5zM928,192h5v5h-5zM928,208h5v5h-5zM928,224h5v5h-5zM928,240h5v5h-5zM928,256h5v5h-5zM928,272h5v5h-5zM928,288h5v5h-5zM928,304h5v5h-5zM928,320h5v5h-5zM928,336h5v5h-5zM928,352h5v5h-5zM928,368h5v5h-5zM928,384h5v5h-5zM928,416h5v5h-5zM936,168h5v5h-5zM936,200h5v5h-5zM936,232h5v5h-5zM936,264h5v5h-5zM936,296h5v5h-5zM936,328h5v5h-5zM936,360h5v5h-5zM936,392h5v5h-5zM944,112h5v5h-5zM944,128h5v5h-5zM944,144h5v5h-5zM944,160h5v5h-5zM944,176h5v5h-5zM944,192h5v5h-5zM944,208h5v5h-5zM944,224h5v5h-5zM944,240h5v5h-5zM944,256h5v5h-5zM944,272h5v5h-5zM944,288h5v5h-5zM944,304h5v5h-5zM944,320h5v5h-5zM944,336h5v5h-5zM944,352h5v5h-5zM944,368h5v5h-5zM944,384h5v5h-5zM944,400h5v5h-5zM944,416h5v5h-5zM944,432h5v5h-5zM952,152h5v5h-5zM952,168h5v5h-5zM952,184h5v5h-5zM952,344h5v5h-5zM952,360h5v5h-5zM952,376h5v5h-5zM960,96h5v5h-5zM960,128h5v5h-5zM960,144h5v5h-5zM960,160h5v5h-5zM960,176h5v5h-5zM960,192h5v5h-5zM960,208h5v5h-5zM960,224h5v5h-5zM960,256h5v5h-5zM960,288h5v5h-5zM960,320h5v5h-5zM960,336h5v5h-5zM960,352h5v5h-5zM960,368h5v5h-5zM960,384h5v5h-5zM960,400h5v5h-5zM960,416h5v5h-5zM960,448h5v5h-5zM968,136h5v5h-5zM968,168h5v5h-5zM968,360h5v5h-5zM968,392h5v5h-5zM976,112h5v5h-5zM976,128h5v5h-5zM976,144h5v5h-5zM976,160h5v5h-5zM976,176h5v5h-5zM976,192h5v5h-5zM976,208h5v5h-5zM976,336h5v5h-5zM976,352h5v5h-5zM976,368h5v5h-5zM976,384h5v5h-5zM976,400h5v5h-5zM976,416h5v5h-5zM976,432h5v5h-5zM984,136h5v5h-5zM984,152h5v5h-5zM984,376h5v5h-5zM984,392h5v5h-5zM984,408h5v5h-5zM992,96h5v5h-5zM992,112h5v5h-5zM992,128h5v5h-5zM992,144h5v5h-5zM992,160h5v5h-5zM992,176h5v5h-5zM992,192h5v5h-5zM992,352h5v5h-5zM992,368h5v5h-5zM992,384h5v5h-5zM992,400h5v5h-5zM992,416h5v5h-5zM992,432h5v5h-5zM992,448h5v5h-5zM1000,136h5v5h-5zM1000,168h5v5h-5zM1000,392h5v5h-5zM1000,424h5v5h-5zM1008,80h5v5h-5zM1008,96h5v5h-5zM1008,112h5v5h-5zM1008,128h5v5h-5zM1008,144h5v5h-5zM1008,160h5v5h-5zM1008,176h5v5h-5zM1008,368h5v5h-5zM1008,384h5v5h-5zM1008,400h5v5h-5zM1008,416h5v5h-5zM1008,432h5v5h-5zM1008,448h5v5h-5zM1008,464h5v5h-5zM1016,120h5v5h-5zM1016,136h5v5h-5zM1016,152h5v5h-5zM1016,408h5v5h-5zM1024,96h5v5h-5zM1024,112h5v5h-5zM1024,128h5v5h-5zM1024,144h5v5h-5zM1024,160h5v5h-5zM1024,192h5v5h-5zM1024,352h5v5h-5zM1024,384h5v5h-5zM1024,400h5v5h-5zM1024,416h5v5h-5zM1024,432h5v5h-5zM1024,448h5v5h-5zM1032,104h5v5h-5zM1032,136h5v5h-5zM1032,392h5v5h-5zM1032,424h5v5h-5zM1040,80h5v5h-5zM1040,96h5v5h-5zM1040,112h5v5h-5zM1040,128h5v5h-5zM1040,144h5v5h-5zM1040,160h5v5h-5zM1040,176h5v5h-5zM1040,368h5v5h-5zM1040,384h5v5h-5zM1040,400h5v5h-5zM1040,416h5v5h-5zM1040,432h5v5h-5zM1040,448h5v5h-5zM1040,464h5v5h-5zM1048,120h5v5h-5zM1048,136h5v5h-5zM1048,408h5v5h-5zM1048,424h5v5h-5zM1056,96h5v5h-5zM1056,112h5v5h-5zM1056,128h5v5h-5zM1056,144h5v5h-5zM1056,160h5v5h-5zM1056,384h5v5h-5zM1056,400h5v5h-5zM1056,416h5v5h-5zM1056,432h5v5h-5zM1056,448h5v5h-5zM1064,104h5v5h-5zM1064,136h5v5h-5zM1064,392h5v5h-5zM1064,424h5v5h-5zM1072,80h5v5h-5zM1072,96h5v5h-5zM1072,112h5v5h-5zM1072,128h5v5h-5zM1072,144h5v5h-5zM1072,160h5v5h-5zM1072,176h5v5h-5zM1072,368h5v5h-5zM1072,384h5v5h-5zM1072,400h5v5h-5zM1072,416h5v5h-5zM1072,432h5v5h-5zM1072,448h5v5h-5zM1072,464h5v5h-5zM1080,120h5v5h-5zM1080,136h5v5h-5zM1080,408h5v5h-5zM1080,424h5v5h-5zM1088,96h5v5h-5zM1088,112h5v5h-5zM1088,128h5v5h-5zM1088,144h5v5h-5zM1088,160h5v5h-5zM1088,192h5v5h-5zM1088,352h5v5h-5zM1088,384h5v5h-5zM1088,400h5v5h-5zM1088,416h5v5h-5zM1088,432h5v5h-5zM1088,448h5v5h-5zM1096,136h5v5h-5zM1096,392h5v5h-5zM1096,424h5v5h-5zM1104,80h5v5h-5zM1104,96h5v5h-5zM1104,112h5v5h-5zM1104,128h5v5h-5zM1104,144h5v5h-5zM1104,160h5v5h-5zM1104,176h5v5h-5zM1104,368h5v5h-5zM1104,384h5v5h-5zM1104,400h5v5h-5zM1104,416h5v5h-5zM1104,432h5v5h-5zM1104,448h5v5h-5zM1104,464h5v5h-5zM1112,120h5v5h-5zM1112,136h5v5h-5zM1112,152h5v5h-5zM1112,408h5v5h-5zM1120,96h5v5h-5zM1120,112h5v5h-5zM1120,128h5v5h-5zM1120,144h5v5h-5zM1120,160h5v5h-5zM1120,176h5v5h-5zM1120,192h5v5h-5zM1120,352h5v5h-5zM1120,368h5v5h-5zM1120,384h5v5h-5zM1120,400h5v5h-5zM1120,416h5v5h-5zM1120,432h5v5h-5zM1120,448h5v5h-5zM1128,136h5v5h-5zM1128,168h5v5h-5zM1128,392h5v5h-5zM1128,424h5v5h-5zM1136,112h5v5h-5zM1136,128h5v5h-5zM1136,144h5v5h-5zM1136,160h5v5h-5zM1136,176h5v5h-5zM1136,192h5v5h-5zM1136,208h5v5h-5zM1136,336h5v5h-5zM1136,352h5v5h-5zM1136,368h5v5h-5zM1136,384h5v5h-5zM1136,400h5v5h-5zM1136,416h5v5h-5zM1136,432h5v5h-5zM1144,152h5v5h-5zM1144,168h5v5h-5zM1144,184h5v5h-5zM1144,376h5v5h-5zM1144,392h5v5h-5zM1152,96h5v5h-5zM1152,128h5v5h-5zM1152,144h5v5h-5zM1152,160h5v5h-5zM1152,176h5v5h-5zM1152,192h5v5h-5zM1152,208h5v5h-5zM1152,224h5v5h-5zM1152,256h5v5h-5zM1152,288h5v5h-5zM1152,320h5v5h-5zM1152,336h5v5h-5zM1152,352h5v5h-5zM1152,368h5v5h-5zM1152,384h5v5h-5zM1152,400h5v5h-5zM1152,416h5v5h-5zM1152,448h5v5h-5zM1160,168h5v5h-5zM1160,200h5v5h-5zM1160,328h5v5h-5zM1160,360h5v5h-5zM1160,392h5v5h-5zM1168,112h5v5h-5zM1168,128h5v5h-5zM1168,144h5v5h-5zM1168,160h5v5h-5zM1168,176h5v5h-5zM1168,192h5v5h-5zM1168,208h5v5h-5zM1168,224h5v5h-5zM1168,240h5v5h-5zM1168,256h5v5h-5zM1168,272h5v5h-5zM1168,288h5v5h-5zM1168,304h5v5h-5zM1168,320h5v5h-5zM1168,336h5v5h-5zM1168,352h5v5h-5zM1168,368h5v5h-5zM1168,384h5v5h-5zM1168,400h5v5h-5zM1168,416h5v5h-5zM1168,432h5v5h-5zM1176,184h5v5h-5zM1176,200h5v5h-5zM1176,216h5v5h-5zM1176,248h5v5h-5zM1176,312h5v5h-5zM1176,328h5v5h-5zM1176,344h5v5h-5zM1176,360h5v5h-5zM1176,376h5v5h-5zM1184,128h5v5h-5zM1184,160h5v5h-5zM1184,176h5v5h-5zM1184,192h5v5h-5zM1184,208h5v5h-5zM1184,224h5v5h-5zM1184,240h5v5h-5zM1184,256h5v5h-5zM1184,272h5v5h-5zM1184,288h5v5h-5zM1184,304h5v5h-5zM1184,320h5v5h-5zM1184,336h5v5h-5zM1184,352h5v5h-5zM1184,368h5v5h-5zM1184,384h5v5h-5zM1184,416h5v5h-5zM1192,200h5v5h-5zM1192,232h5v5h-5zM1192,248h5v5h-5zM1192,264h5v5h-5zM1192,296h5v5h-5zM1192,328h5v5h-5zM1192,360h5v5h-5zM1200,144h5v5h-5zM1200,160h5v5h-5zM1200,176h5v5h-5zM1200,192h5v5h-5zM1200,208h5v5h-5zM1200,224h5v5h-5zM1200,240h5v5h-5zM1200,256h5v5h-5zM1200,272h5v5h-5zM1200,288h5v5h-5zM1200,304h5v5h-5zM1200,320h5v5h-5zM1200,336h5v5h-5zM1200,352h5v5h-5zM1200,368h5v5h-5zM1200,384h5v5h-5zM1200,400h5v5h-5zM1208,248h5v5h-5zM1208,280h5v5h-5zM1208,312h5v5h-5zM1216,160h5v5h-5zM1216,192h5v5h-5zM1216,208h5v5h-5zM1216,224h5v5h-5zM1216,240h5v5h-5zM1216,256h5v5h-5zM1216,272h5v5h-5zM1216,288h5v5h-5zM1216,304h5v5h-5zM1216,320h5v5h-5zM1216,336h5v5h-5zM1216,352h5v5h-5zM1216,384h5v5h-5zM1232,208h5v5h-5zM1232,224h5v5h-5zM1232,240h5v5h-5zM1232,256h5v5h-5zM1232,272h5v5h-5zM1232,288h5v5h-5zM1232,304h5v5h-5zM1232,320h5v5h-5zM1232,336h5v5h-5zM1248,224h5v5h-5zM1248,256h5v5h-5zM1248,288h5v5h-5zM1248,320h5v5h-5z" fill="#4F46E5" opacity="0.18"/>
+
+    <g filter="url(#arch-sh)">
+      <rect x="36" y="38" width="600" height="436" rx="4" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+      <rect x="36" y="38" width="600" height="4" rx="2" fill="url(#arch-stripe)"/>
+      <text x="58" y="68" class="m" font-size="12" font-weight="700" fill="#475569" letter-spacing="0.6">PROJECT MANAGEMENT HUB · LOCAL OR PRIVATE REPO</text>
+      <text x="614" y="68" text-anchor="end" class="m" font-size="12" font-weight="700" fill="#0369A1">one-ai-workspace/</text>
+      <line x1="56" y1="82" x2="616" y2="82" stroke="#DCE4F0" stroke-width="1"/>
+
+      
+      <g transform="translate(56, 98)">
+        <rect width="560" height="60" rx="3" fill="#F8FAFD" stroke="#CBD5E1" stroke-width="1.15"/>
+        <rect width="4.5" height="60" rx="1" fill="#D4401A"/>
+        <text x="18" y="25" class="s" font-size="15.5" font-weight="700" fill="#0F172A">Rules, Profile &amp; Tools</text>
+        <text x="546" y="24" text-anchor="end" class="m" font-size="11" font-weight="700" fill="#C23512">AUTO-SYNCED</text>
+        <text x="18" y="47" class="m" font-size="11.8" font-weight="600" fill="#475569">AGENTS.md → CLAUDE.md · GEMINI.md · ME.md · TOOLS.md</text>
+      </g>
+      <g transform="translate(56, 172)">
+        <rect width="560" height="60" rx="3" fill="#F8FAFD" stroke="#CBD5E1" stroke-width="1.15"/>
+        <rect width="4.5" height="60" rx="1" fill="#0284C7"/>
+        <text x="18" y="25" class="s" font-size="15.5" font-weight="700" fill="#0F172A">Weekly Focus &amp; Active Projects</text>
+        <text x="546" y="24" text-anchor="end" class="m" font-size="11" font-weight="700" fill="#0369A1">ACTIVE STATE</text>
+        <text x="18" y="47" class="m" font-size="11.8" font-weight="600" fill="#475569">NOW.md (≤ 80 lines) · projects/&lt;name&gt;/STATUS.md (links to code)</text>
+      </g>
+      <g transform="translate(56, 246)">
+        <rect width="560" height="60" rx="3" fill="#F8FAFD" stroke="#CBD5E1" stroke-width="1.15"/>
+        <rect width="4.5" height="60" rx="1" fill="#4F46E5"/>
+        <text x="18" y="25" class="s" font-size="15.5" font-weight="700" fill="#0F172A">Shared Skills Library</text>
+        <text x="546" y="24" text-anchor="end" class="m" font-size="11" font-weight="700" fill="#4338CA">CROSS-TOOL</text>
+        <text x="18" y="47" class="m" font-size="11.8" font-weight="600" fill="#475569">skills/&lt;name&gt;/SKILL.md → .agents/skills/ &amp; .claude/skills/</text>
+      </g>
+      <g transform="translate(56, 320)">
+        <rect width="560" height="60" rx="3" fill="#F8FAFD" stroke="#CBD5E1" stroke-width="1.15"/>
+        <rect width="4.5" height="60" rx="1" fill="#E11D48"/>
+        <text x="18" y="25" class="s" font-size="15.5" font-weight="700" fill="#0F172A">Capture, Reference &amp; Ideas</text>
+        <text x="546" y="24" text-anchor="end" class="m" font-size="11" font-weight="700" fill="#BE123C">ORGANIZED</text>
+        <text x="18" y="47" class="m" font-size="11.8" font-weight="600" fill="#475569">inbox/ (voice notes &amp; dumps) · notes/ · archive/ · expansions/</text>
+      </g>
+      <g transform="translate(56, 394)">
+        <rect width="560" height="60" rx="3" fill="#F8FAFD" stroke="#CBD5E1" stroke-width="1.15"/>
+        <rect width="4.5" height="60" rx="1" fill="#D97706"/>
+        <text x="18" y="25" class="s" font-size="15.5" font-weight="700" fill="#0F172A">Gitignored Local Boundary</text>
+        <text x="546" y="24" text-anchor="end" class="m" font-size="11" font-weight="700" fill="#B45309">LOCAL ONLY</text>
+        <text x="18" y="47" class="m" font-size="11.8" font-weight="600" fill="#475569">private/ · local/ (heavy files) — ignored by Git · no secrets</text>
+      </g>
+    </g>
+
+    <line x1="756" y1="42" x2="756" y2="474" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <g transform="translate(668, 42)">
+      <rect width="176" height="44" rx="4" fill="#FFF3F0" stroke="#D4401A" stroke-width="1.3"/>
+      <text x="88" y="20" text-anchor="middle" class="m" font-size="11" font-weight="800" fill="#C23512">POINTER LINKS ONLY</text>
+      <text x="88" y="35" text-anchor="middle" class="m" font-size="10.5" font-weight="600" fill="#475569">Never nest .git inside hub</text>
+    </g>
+
+    <g aria-hidden="true">
+      <path d="M 636,186.5 C 731,186.5 771,170.5 876,170.5" fill="none" stroke="#0284C7" stroke-width="1.15" stroke-opacity="0.30"/>
+      <path d="M 636,190 C 731,190 771,174 876,174" fill="none" stroke="#0284C7" stroke-width="2.4" stroke-opacity="0.88"/>
+      <path d="M 636,193.5 C 731,193.5 771,177.5 876,177.5" fill="none" stroke="#0284C7" stroke-width="1.15" stroke-opacity="0.30"/>
+      <path d="M 636,200.5 C 731,200.5 771,270.5 876,270.5" fill="none" stroke="#4F46E5" stroke-width="1.15" stroke-opacity="0.30"/>
+      <path d="M 636,204 C 731,204 771,274 876,274" fill="none" stroke="#4F46E5" stroke-width="2.4" stroke-opacity="0.88"/>
+      <path d="M 636,207.5 C 731,207.5 771,277.5 876,277.5" fill="none" stroke="#4F46E5" stroke-width="1.15" stroke-opacity="0.30"/>
+      <path d="M 636,214.5 C 731,214.5 771,370.5 876,370.5" fill="none" stroke="#D97706" stroke-width="1.15" stroke-opacity="0.30"/>
+      <path d="M 636,218 C 731,218 771,374 876,374" fill="none" stroke="#D97706" stroke-width="2.4" stroke-opacity="0.88"/>
+      <path d="M 636,221.5 C 731,221.5 771,377.5 876,377.5" fill="none" stroke="#D97706" stroke-width="1.15" stroke-opacity="0.30"/>
+      <path class="pkt pkt-0" d="M 636,190 C 731,190 771,174 876,174" fill="none" stroke="#0284C7" stroke-width="3.6" stroke-linecap="round" stroke-dasharray="34 260"/>
+      <path class="pkt pkt-0" d="M 636,190 C 731,190 771,174 876,174" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="9 285"/>
+      <path class="pkt pkt-1" d="M 636,204 C 731,204 771,274 876,274" fill="none" stroke="#4F46E5" stroke-width="3.6" stroke-linecap="round" stroke-dasharray="34 260"/>
+      <path class="pkt pkt-1" d="M 636,204 C 731,204 771,274 876,274" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="9 285"/>
+      <path class="pkt pkt-2" d="M 636,218 C 731,218 771,374 876,374" fill="none" stroke="#D97706" stroke-width="3.6" stroke-linecap="round" stroke-dasharray="34 260"/>
+      <path class="pkt pkt-2" d="M 636,218 C 731,218 771,374 876,374" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="9 285"/>
+      <circle cx="636" cy="190" r="3.4" fill="#0284C7" stroke="#FFFFFF" stroke-width="1.2"/>
+      <circle cx="876" cy="174" r="3.8" fill="#0284C7" stroke="#FFFFFF" stroke-width="1.2"/>
+      <circle cx="636" cy="204" r="3.4" fill="#4F46E5" stroke="#FFFFFF" stroke-width="1.2"/>
+      <circle cx="876" cy="274" r="3.8" fill="#4F46E5" stroke="#FFFFFF" stroke-width="1.2"/>
+      <circle cx="636" cy="218" r="3.4" fill="#D97706" stroke="#FFFFFF" stroke-width="1.2"/>
+      <circle cx="876" cy="374" r="3.8" fill="#D97706" stroke="#FFFFFF" stroke-width="1.2"/>
+    </g>
+
+    <g transform="translate(876, 40)">
+      <text x="0" y="22" class="m" font-size="12" font-weight="700" fill="#475569" letter-spacing="0.6">SEPARATE CODE REPOS</text>
+      <text x="0" y="50" class="s" font-size="24" font-weight="800" fill="#0F172A">Outside this folder</text>
+      <text x="0" y="75" class="s" font-size="14" font-weight="500" fill="#334155">Keep websites, apps, and builds in their own repos.</text>
+    </g>
+
+    
+    <g filter="url(#arch-sh)" transform="translate(876, 136)">
+      <rect width="368" height="76" rx="4" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+      <rect width="4.5" height="76" rx="1" fill="#0284C7"/>
+      <text x="20" y="30" class="m" font-size="15.5" font-weight="700" fill="#0F172A">~/Code/my-website/</text>
+      <text x="352" y="29" text-anchor="end" class="m" font-size="11" font-weight="700" fill="#0369A1">CODE REPO</text>
+      <text x="20" y="55" class="s" font-size="13.5" font-weight="500" fill="#475569">Own .git · deploys · assets</text>
+    </g>
+    <g filter="url(#arch-sh)" transform="translate(876, 236)">
+      <rect width="368" height="76" rx="4" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+      <rect width="4.5" height="76" rx="1" fill="#4F46E5"/>
+      <text x="20" y="30" class="m" font-size="15.5" font-weight="700" fill="#0F172A">~/Code/my-app/</text>
+      <text x="352" y="29" text-anchor="end" class="m" font-size="11" font-weight="700" fill="#4338CA">CODE REPO</text>
+      <text x="20" y="55" class="s" font-size="13.5" font-weight="500" fill="#475569">Own .git · tests · releases</text>
+    </g>
+    <g filter="url(#arch-sh)" transform="translate(876, 336)">
+      <rect width="368" height="76" rx="4" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+      <rect width="4.5" height="76" rx="1" fill="#D97706"/>
+      <text x="20" y="30" class="m" font-size="15.5" font-weight="700" fill="#0F172A">github.com/you/app</text>
+      <text x="352" y="29" text-anchor="end" class="m" font-size="11" font-weight="700" fill="#B45309">REMOTE</text>
+      <text x="20" y="55" class="s" font-size="13.5" font-weight="500" fill="#475569">Remote repo linked by URL</text>
+    </g>
+
+    <g transform="translate(876, 434)">
+      <rect width="368" height="40" rx="4" fill="#F1F5FA" stroke="#CBD5E1" stroke-width="1.15"/>
+      <text x="184" y="24.5" text-anchor="middle" class="m" font-size="12" font-weight="600" fill="#475569">Linked from projects/&lt;name&gt;/STATUS.md</text>
+    </g>
+
+    <rect x="0.75" y="0.75" width="1278.5" height="514.5" rx="4" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
+  </g>
+</svg>
