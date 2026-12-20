@@ -19,7 +19,11 @@ Keep plans, notes, decisions, and progress here. Keep each website or app in its
 
 Open your AI app in this folder and paste:
 
-> Read `SETUP.md` and set up this workspace with me. Ask me the setup questions in plain English, fill out `ME.md`, `NOW.md`, `TOOLS.md`, and my first project folder, check that everything matches, and tidy up the starter instructions when we finish. Ask before making any external or public changes.
+> Read `SETUP.md` and set up this workspace with me. First, check what you can access here: my current AI memory settings, recent sessions from the past 45 days (if available), connected GitHub repositories, and any tools or apps already in use (such as Obsidian or a task board). Tell me what you could and could not inspect, then ask me the setup questions in plain English, including which coding agents and everyday AI assistants I use (like Claude, Codex, Cursor, ChatGPT, Grok Bot, or Muse). Based on what you find and my answers, fill out `ME.md`, `NOW.md`, `TOOLS.md`, and my first project folder, suggest active code repos worth linking from `projects/`, and recommend whether shared `memory/` or specific `expansions/` are worth turning on now. Confirm my picks before enabling add-ons or changing external settings, check that all links and rules match, and tidy up the starter instructions when we finish. Ask before making any external or public changes.
+
+**Want your coding agent to fetch this repo for you first?** Paste this prompt into Claude Code, Codex, Cursor, or Antigravity:
+
+> Use `https://github.com/brefledev/one-ai-workspace` to set up my personal AI workspace folder on this computer (keep it local or in a private repo, never public). Read `SETUP.md`, check what you can access (my current AI memory settings, recent sessions from the past 45 days if available, connected GitHub repos, and existing tools like Obsidian), tell me what you could and could not inspect, and ask me the setup questions in plain English. Fill out `ME.md`, `NOW.md`, `TOOLS.md`, and my first project folder, suggest active repos to link from `projects/`, recommend whether shared `memory/` or specific `expansions/` fit my workflow now, verify everything matches after I confirm, and tidy up the starter instructions. Ask before making any external or public changes.
 
 No Node.js or Git is required. Every core file is plain Markdown. If you have Node.js (20+ LTS) and Git installed, setup can also turn on optional automated checks that catch accidental mistakes before you commit.
 
