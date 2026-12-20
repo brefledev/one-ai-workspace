@@ -1,0 +1,19 @@
+#!/bin/sh
+set -eu
+
+ROOT="$(git rev-parse --show-toplevel 2>/dev/null || pwd)"
+cd "$ROOT"
+
+if [ ! -f "scripts/workspace.mjs" ]; then
+  echo "FAIL: workspace pre-commit hook is enabled, but scripts/workspace.mjs is missing." >&2
+  echo "Restore scripts/workspace.mjs or disable this hook with: git config --unset core.hooksPath" >&2
+  exit 1
+fi
+
+if ! command -v node >/dev/null 2>&1; then
+  echo "FAIL: workspace pre-commit hook is enabled, but Node.js is not on PATH." >&2
+  echo "Install Node.js 20+ LTS or disable this hook with: git config --unset core.hooksPath" >&2
+  exit 1
+fi
+
+exec node scripts/workspace.mjs check --staged

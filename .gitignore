@@ -1,0 +1,35 @@
+# Keep private files out of Git by default
+private/*
+!private/README.md
+
+# Keep heavy local files out of Git
+local/*
+!local/.gitkeep
+
+# Optional Obsidian app settings (untrack local editor state)
+.obsidian/
+
+# Secrets and environment files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+*credentials*.json
+*secret*.json
+
+# Build output and package caches (codebases belong outside this folder)
+node_modules/
+dist/
+build/
+.venv/
+__pycache__/
+
+# OS and editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.tmp
