@@ -20,10 +20,11 @@ Before collecting personal details, run a quick read-only check of your environm
 
 1. **Write access:** Confirm you can read and edit files in this folder. If you are in a read-only chat without folder editing, tell the owner up front, complete the interview, and return ready-to-save Markdown blocks with clear save paths.
 2. **Git location and repository visibility:** If shell access and `git` are available, run `git rev-parse --show-toplevel` to check whether this folder is a Git repo root or sits inside another parent Git repository. If it sits inside a parent repo, warn the owner before saving personal notes here. If a remote exists, remember `git remote -v` shows addresses only, with zero visibility info. Check repository visibility with authenticated `gh repo view --json visibility,isPrivate` when available; if visibility cannot be verified, tell the owner visibility is unknown and ask them to confirm the repo is Private before saving personal details. Never push automatically.
-3. **Existing personal content:** Read `ME.md`, `NOW.md`, `TOOLS.md`, `projects/`, and `skills/`. If parts of this workspace are already filled out, preserve every existing answer, project, and skill so setup stays safe to rerun.
-4. **Memory settings, existing skills, recent work, and connected tools (read-only, only where available):**
+3. **Existing personal content:** Read `ME.md`, `NOW.md`, `TOOLS.md`, `projects/`, `skills/`, and `routines/`. If parts of this workspace are already filled out, preserve every existing answer, project, skill, and routine row so setup stays safe to rerun.
+4. **Memory settings, existing skills, scheduled routines, recent work, and connected tools (read-only, only where available):**
    - **Existing AI memory:** Check whether this AI app already has built-in memory or user-level rules enabled through supported read paths.
    - **Existing skills or reusable prompts:** Check whether the owner already has skills or custom prompt files visible to this tool (do not assume any fixed folder layout or snoop outside standard AI tool folders without asking).
+   - **Existing scheduled tasks or routines:** Check whether any local scheduled tasks, automations, or cron jobs are visible through standard read paths (never guess or assume schedules on apps you cannot inspect).
    - **Recent sessions (past ~45 days, if accessible):** If this platform exposes recent chat history or local session summaries, scan for recurring projects, repeated corrections, or workflows where an idea in `expansions/` or a new skill in `skills/` would help right away. If session history is unavailable, state that in one line and move on.
    - **Connected GitHub repos (if GitHub or `gh` CLI is connected):** List recent active repositories read-only so you can suggest linking active code or website repos from `projects/` instead of making the owner type links by hand.
    - **Local tools and apps:** Check whether `git` and `node` (20+ LTS) are available, and note any visible signs of tools they already use (such as Obsidian or a connected task board). Setup works fine without Git or Node.js.
@@ -40,7 +41,7 @@ Then ask these seven plain-English questions together in one short message (if y
 2. **All AI tools you use:** Which AI coding agents and everyday AI assistants do you use? (For example: Claude Code, OpenAI Codex, Gemini CLI, Antigravity, Hermes Agent, Grok Build, GitHub Copilot, Cursor, Windsurf, ChatGPT, Claude web/desktop, Gemini, Grok Bot, Meta Muse.)
 3. **This week's plate:** What 1–3 active projects or tasks are on your plate right now, and which one should we set up first?
 4. **Where you left off:** On that first project, what is already done, what is stuck, or what decision is next?
-5. **Existing repos, skills, and everyday tools:** Are there active GitHub repos or local code folders you want linked from `projects/`, existing skills or reusable prompts you want shared or indexed in `skills/`, or apps you already live in (like Obsidian, Trello, Linear, or GitHub Projects)?
+5. **Existing repos, skills, routines, and everyday tools:** Are there active GitHub repos or local code folders you want linked from `projects/`, existing skills or reusable prompts you want shared or indexed in `skills/`, scheduled AI tasks or automations you already run across apps, or tools you live in (like Obsidian, Trello, Linear, or GitHub Projects)?
 6. **Writing style and pet peeves:** How do you like AI answers written, and what drives you nuts?
 7. **Boundaries:** Is there anything AI must leave alone or always ask about before touching?
 
@@ -57,8 +58,11 @@ Using what you verified and the owner's answers, update these files without dele
    - If the owner already has skills elsewhere, ask whether they prefer **(a) copying or moving them into `skills/<name>/SKILL.md`** so every AI app shares one source (preserving originals until verified), or **(b) leaving existing skill files where they live and listing them in the External Skills Index inside `skills/README.md`**.
    - Keep the two starter skills (`plain-english`, `session-handoff`) unless the owner wants to remove or edit them.
    - If Node.js is available and `skills/` changed, run `node scripts/workspace.mjs sync` so `.agents/skills/` and `.claude/skills/` match `skills/`.
-5. **`TOOLS.md`** — List every AI coding agent, hosted/mobile assistant (such as ChatGPT, Claude web, Gemini, Grok Bot, or Meta Muse), connected account, MCP/tool connector, and optional local tool (`git`, `node`). Mark each item as **Verified** (observed working), **Reported** (the owner uses it, access unverified), **Off-limits**, or **Not installed**. Keep personal use separate from AI access (using Gmail personally does not grant AI Gmail access).
-6. **Tool parity files (only if `AGENTS.md` changed, `skills/` changed, or Copilot was requested):**
+5. **`routines/README.md` (track recurring tasks across every app):**
+   - If the owner already runs scheduled tasks or automations (such as ChatGPT Scheduled, Claude scheduled tasks, Codex or Cursor automations, Hermes cron, OS Task Scheduler / cron, or GitHub Actions), log one row per routine (`Runs in`, `Routine`, `State`, `When`, `Last checked / result` with today's date). Mark anything you could not inspect directly as `Unverified`.
+   - If they have no scheduled tasks yet, leave the starter tables untouched for later.
+6. **`TOOLS.md`** — List every AI coding agent, hosted/mobile assistant (such as ChatGPT, Claude web, Gemini, Grok Bot, or Meta Muse), connected account, MCP/tool connector, and optional local tool (`git`, `node`). Mark each item as **Verified** (observed working), **Reported** (the owner uses it, access unverified), **Off-limits**, or **Not installed**. Keep personal use separate from AI access (using Gmail personally does not grant AI Gmail access).
+7. **Tool parity files (only if `AGENTS.md` changed, `skills/` changed, or Copilot was requested):**
    - Ordinarily `AGENTS.md` stays untouched during setup because personal details live in `ME.md`, `NOW.md`, and `TOOLS.md`.
    - If the owner asked for custom global rules in `AGENTS.md` or added skills under `skills/`, run `node scripts/workspace.mjs sync` (add `--with-copilot` if they use GitHub Copilot). Without Node.js, mirror updated `AGENTS.md` text into `GEMINI.md` directly.
 
@@ -73,7 +77,7 @@ Treat `expansions/` as a menu of optional ideas. Never dump all twelve on a begi
 - **Obsidian Mode (`expansions/obsidian.md`):** Suggest right away if they already use Obsidian.
 - **Git Safety Guard (`expansions/git-safety.md`):** Suggest if this folder is a Git repository root and Node.js (20+ LTS) is installed (`node scripts/workspace.mjs install-hooks`; refuses to override existing global, local, or default hooks unless `--force` is passed).
 - **Backups and Restore (`expansions/backups-and-restore.md`):** Suggest if they plan to store anything in gitignored `private/` or `local/` or switch between multiple machines.
-- **Two-Model Review, Routines, Helper Roles, Kanban Mirror, or Proof of Work:** Suggest only when recent sessions or answers show multi-model checking, weekly reviews, repeated specialist work, an active board (Trello, Linear, GitHub Projects), or verification pain.
+- **Two-Model Review, Scheduled Routines, Helper Roles, Kanban Mirror, or Proof of Work:** Suggest only when recent sessions or answers show multi-model checking, weekly reviews or scattered app schedules (`expansions/routines.md`), repeated specialist work, an active board (Trello, Linear, GitHub Projects), or verification pain.
 
 Apply only the ideas the owner approves, and leave the rest untouched in `expansions/` for later.
 
@@ -90,13 +94,13 @@ Ask the owner before moving or replacing starter docs (or do it right away if th
 Run verification after Step 5 so the final post-cleanup state is what gets checked:
 
 - **If Node.js is installed:** Run `node scripts/workspace.mjs check` and fix every error it reports.
-- **Without Node.js:** Read back `README.md`, `ME.md`, `NOW.md`, `TOOLS.md`, `projects/README.md`, `skills/README.md`, and each new project `STATUS.md`. Confirm every internal link points to an existing file, `NOW.md` is at or under 80 lines, and no starter placeholders remain in edited files.
+- **Without Node.js:** Read back `README.md`, `ME.md`, `NOW.md`, `TOOLS.md`, `projects/README.md`, `skills/README.md`, `routines/README.md`, and each new project `STATUS.md`. Confirm every internal link points to an existing file, `NOW.md` is at or under 80 lines, and no starter placeholders remain in edited files.
 
 ## Step 7: Finish with a plain-English summary
 
 Reply concisely with:
 
-- Where their workspace lives, what files you set up, how `skills/` was configured, and which existing repos or tools were linked.
+- Where their workspace lives, what files you set up, how `skills/` and `routines/` were configured, and which existing repos or tools were linked.
 - Which memory mode and expansion ideas were turned on (and which stay in `expansions/` for later).
 - What checks passed (plus anything you could not inspect or skipped because Git, Node.js, or session history was absent).
 - One concrete next step to start working on their first project right away, plus the quick handoff test: wrap up with `skills/session-handoff/SKILL.md`, then open a second AI tool in this folder (or attach `NOW.md` and `STATUS.md` in a web chat) and ask *"Where did I leave off, and what should I do next?"*

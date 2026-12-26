@@ -10,7 +10,7 @@ Edit `AGENTS.md` when rules change, or edit `skills/<name>/SKILL.md` when shared
 2. **Read context before acting.** At the start of each session, read `ME.md`, `NOW.md`, and `TOOLS.md`. When working on a specific project, open `projects/<project>/STATUS.md`. For repeatable tasks, check `skills/README.md` first.
 3. **Keep codebases in separate folders.** Store plans, notes, links, decisions, and status here. This workspace itself can be a Git repository, and every website or software codebase belongs in its own separate folder or Git repository outside this workspace (for example `~/Code/<project>`), linked from `projects/<project>/STATUS.md`. Never nest another `.git` repository inside a subfolder of this workspace, and keep build folders (`node_modules/`, `dist/`, `.venv/`) out of here.
 4. **Keep `NOW.md` short and current.** `NOW.md` holds active work only: the item, owner, current status, next concrete step, and a link to its project file. Keep it at or under 80 lines (hard cap: 100 lines and 10,000 characters). Move finished work to `Recently Finished`, and drop entries older than 7 days while keeping details in the project's `STATUS.md`.
-5. **Save progress where the next tool can find it.** After a decision, milestone, or status change, update the project's `STATUS.md` and the matching line in `NOW.md` (see `skills/session-handoff/SKILL.md`).
+5. **Save progress where the next tool can find it.** After a decision, milestone, or status change, update the project's `STATUS.md` and the matching line in `NOW.md` (see `skills/session-handoff/SKILL.md`). When you add, change, pause, or check a recurring schedule in any app, update its row in `routines/README.md` with the check date.
 6. **Plan before big edits and ask before risky actions.** Show a short plan before editing many files or reorganizing folders. Get a clear yes before pushing to a public repository, publishing a website or post, sending email or messages, spending money, changing account permissions, or deleting files.
 7. **Separate verified facts from guesses.** Never invent file paths, quotes, numbers, links, or command results. Say "I don't know" when information is missing and label assumptions clearly.
 8. **Follow safe Git habits.** When this folder uses Git, check `git status` and fetch or pull before editing. Make small commits with clear plain-English messages. Never force-push or rewrite shared history. Never discard uncommitted edits without the owner's explicit yes.
@@ -25,6 +25,7 @@ Edit `AGENTS.md` when rules change, or edit `skills/<name>/SKILL.md` when shared
 |---|---|
 | `projects/` | One subfolder per active project, each with a `STATUS.md` and links to any external code repo. |
 | `skills/` | Reusable step-by-step `SKILL.md` recipes shared across AI tools, plus an optional index of existing external skills. |
+| `routines/` | Cross-app schedule tracker (`routines/README.md`) and recurring routine prompts across all AI tools and schedulers. |
 | `inbox/` | Quick notes, voice-memo transcripts, meeting dumps, links, and rough ideas to sort later. |
 | `notes/` | Reusable reference notes you want across multiple projects. |
 | `archive/` | Finished or shelved projects and old notes kept out of active clutter. |
